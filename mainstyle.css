@@ -1,0 +1,185 @@
+/* Design System */
+
+:root {
+    --body-background: #FCE4D6;
+    --prep-background: #ffc6cd40;
+    --prep-heading: #692f88;
+    --listMarkers-and-headings: #723823;
+    --main-background: #fff;
+}
+
+@font-face {
+    font-family: "youngseriff";
+    src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+@font-face {
+    font-family: "outfit";
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+
+
+
+/* GLOBAL RULES */
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-background);
+    min-height: 100vh;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    /* border: solid 3px red; */
+}
+
+h1 {
+    font-family: "youngseriff", sans-serif
+}
+
+li {
+    padding-bottom: 10px;
+}
+
+h2 {
+    padding-bottom: 15px;
+}
+
+h2,
+tabl,
+ul,
+ol {
+    font-family: sans-serif;
+}
+
+ul,
+ol {
+    padding-left: 20px;
+    padding-bottom: 25px;
+}
+
+li {
+    padding-left: 10px;
+}
+
+
+
+/* main */
+main {
+    display: flex;
+    justify-content: center;
+    /* border: dashed 3px blue; */
+    width: 85%;
+    margin-top: 50px;
+}
+
+article {
+    background-color: var(--main-background);
+    max-width: 65%;
+    padding: 25px;
+    border-radius: 15px;
+    /* border: solid 3px black; */
+    display: flex;
+    flex-flow: column;
+    gap: 25px;
+
+    & img {
+        max-width: 100%;
+        border-radius: 10px;
+        object-fit: contain;
+
+    }
+
+    & h1 {
+        margin-bottom: 25px;
+    }
+
+    /* prep section */
+    & section:nth-of-type(1) {
+        background-color: var(--prep-background);
+        padding: 15px;
+
+        & h2 {
+            color: var(--prep-heading);
+        }
+
+        & ul li::marker {
+            color: var(--prep-heading);
+        }
+    }
+}
+
+
+
+.ingredients {
+    border-bottom: 1px solid lightgray;
+
+    & h2 {
+        color: var(--listMarkers-and-headings);
+    }
+
+    & ul li::marker {
+        color: var(--listMarkers-and-headings);
+    }
+
+    & li {
+        padding-bottom: 10px;
+    }
+
+}
+
+.instructions {
+    border-bottom: 1px solid lightgray;
+
+    & h2 {
+        color: var(--listMarkers-and-headings);
+    }
+
+    & ol li::marker {
+        color: var(--listMarkers-and-headings);
+        font-weight: bolder;
+    }
+}
+
+.nutrition {
+
+    h2,
+    table tr td:nth-of-type(2) {
+        color: var(--listMarkers-and-headings);
+    }
+
+    table tr td:nth-of-type(2) {
+        font-weight: bold;
+    }
+
+    table tr td:nth-of-type(1) {
+        color: rgb(136, 136, 136);
+        font-weight: bold;
+    }
+
+    & table {
+        width: 100%;
+        border-collapse: collapse;
+
+        & td {
+            border-bottom: solid 1px lightgray;
+            padding: 15px;
+        }
+    }
+
+    & table caption {
+        text-align: start;
+        padding-bottom: 10px;
+    }
+
+}
+
+
+
+/* ol li::marker,
+ul li::marker {
+    color: var(--prep-heading);
+} */
